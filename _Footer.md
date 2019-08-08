@@ -1,0 +1,1 @@
+Copyright (c) HADatAc.org
