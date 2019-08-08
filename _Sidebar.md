@@ -11,7 +11,11 @@
    2.3. [Apache Solr and Lucene Queries]()  
    2.4. [Blazegraph and Sparql Queries]() 
 3. [Package Organization]()  
-   3.1. Console Classes  
-   3.2. POJO Classes  
-4. [Regression Test]()  
+   3.1. [Console Classes]()  
+   3.2. [POJO Classes]()  
+4. [Complex Code Explained]()  
+   4.1. [Data Ingestion]()  
+   4.2. [Faceted Search]()    
+   4.3. [Object Alignment]()  
+5. [Regression Test]()  
    4.1. [Study Ingestion Test]()  
