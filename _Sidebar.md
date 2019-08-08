@@ -18,4 +18,4 @@
    4.2. [Faceted Search]()    
    4.3. [Object Alignment]()  
 5. [Regression Test]()  
-   5.1. [Study Ingestion Test]()  
+   5.1. [Study Ingestion Test](https://github.com/paulopinheiro1234/hadatac-devguide/wiki/5.1.-Study-Ingestion-Test)  
