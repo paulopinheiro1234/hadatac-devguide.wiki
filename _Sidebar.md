@@ -20,7 +20,7 @@
    4.2. [POJO Classes]()  
 5. [Regression Test](https://github.com/paulopinheiro1234/hadatac-devguide/wiki/HADatAc-Developers-Guide#5-regression-test)  
    5.1. [Study Ingestion Test](https://github.com/paulopinheiro1234/hadatac-devguide/wiki/5.1.-Study-Ingestion-Test)  
-6. [Complex Code Explained]()  
+6. [Complex Code Explained](https://github.com/paulopinheiro1234/hadatac-devguide/wiki/HADatAc-Developers-Guide#6-complex-code-explained)  
    6.1. [Data Ingestion]()  
    6.2. [Data Faceted Search](https://github.com/paulopinheiro1234/hadatac-devguide/wiki/6.2.-Data-Faceted-Search)
    6.3. [Data Spatial Search]()      
