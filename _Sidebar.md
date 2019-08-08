@@ -15,7 +15,7 @@
    3.1. [Cloning the code]()  
    3.2. [Forking the code]()  
    3.3. [Pull Requests]()  
-4. [Package Organization]()  
+4. [Package Organization](https://github.com/paulopinheiro1234/hadatac-devguide/wiki/HADatAc-Developers-Guide#4-package-organization)  
    4.1. [Console Classes]()  
    4.2. [POJO Classes]()  
 5. [Regression Test]()  
