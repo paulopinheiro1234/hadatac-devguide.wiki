@@ -22,6 +22,6 @@
    5.1. [Study Ingestion Test](https://github.com/paulopinheiro1234/hadatac-devguide/wiki/5.1.-Study-Ingestion-Test)  
 6. [Complex Code Explained]()  
    6.1. [Data Ingestion]()  
-   6.2. [Data Faceted Search]()
+   6.2. [Data Faceted Search](https://github.com/paulopinheiro1234/hadatac-devguide/wiki/6.2.-Data-Faceted-Search)
    6.3. [Data Spatial Search]()      
    6.4. [Object Alignment]() 
