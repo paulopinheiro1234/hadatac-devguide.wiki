@@ -1,1 +1,1 @@
-Copyright (c) HADatAc.org
+Copyright (c) 2019 [HADatAc.org](http://hadatac.org)
