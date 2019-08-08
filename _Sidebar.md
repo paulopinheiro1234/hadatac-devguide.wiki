@@ -11,7 +11,7 @@
    2.3. [Play Framework]()  
    2.4. [Apache Solr and Lucene Queries]()  
    2.5. [Blazegraph and Sparql Queries]() 
-3. [Work with HADatAc Code in Git]()  
+3. [Work with HADatAc Code in Git](https://github.com/paulopinheiro1234/hadatac-devguide/wiki/HADatAc-Developers-Guide#3-work-with-hadatac-code-in-git)  
    3.1. [Cloning the code]()  
    3.2. [Forking the code]()  
    3.3. [Pull Requests]()  
