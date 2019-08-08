@@ -12,3 +12,6 @@ This documentation is about how to understand HADatAc code and to contribute to 
 
 5. Regression Test
 
+6. Complex Code Explained
+
+
