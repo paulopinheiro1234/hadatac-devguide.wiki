@@ -2,16 +2,28 @@ This is [HADatAc](https://github.com/paulopinheiro1234/hadatac/wiki)'s Developer
 
 This documentation is about how to understand HADatAc code and to contribute to it. If your current goal is to learn about how to use the framework, we recommend the reading of HADatAc's [User Guide](https://github.com/paulopinheiro1234/hadatac/wiki/HADatAc-User-Guide).
  
-1. Development Installation
+## 1. Development Installation
 
-2. Underlying Technologies
+Explains the process of creating a development environment for HADatAc developers. The installation of HADatAc in a production environment is described in the User Guide
 
-3. Work with HADatAc Code in Git
+## 2. Underlying Technologies
 
-4. Package Organization
+Mainly a link to technologies used in HADatAc. HADatAc-specific usages of these technologies are also described along with the link to these technologies. 
 
-5. Regression Test
+## 3. Work with HADatAc Code in Git
 
-6. Complex Code Explained
+How to get the source code, how to proceed to contribute code back to the major repository.
+
+## 4. Package Organization
+
+Where HADatAc functionalities are implemented in the code.
+
+## 5. Regression Test
+
+How to verify if the overall code is still working fine after some part of the code has been modified.
+
+## 6. Complex Code Explained
+
+A more in-depth description of complex classes of the framework
 
 
