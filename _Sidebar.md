@@ -18,4 +18,4 @@
    4.2. [Faceted Search]()    
    4.3. [Object Alignment]()  
 5. [Regression Test]()  
-   4.1. [Study Ingestion Test]()  
+   5.1. [Study Ingestion Test]()  
