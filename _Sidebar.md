@@ -3,7 +3,8 @@
 [Developer Guide](https://github.com/paulopinheiro1234/hadatac-devguide/wiki/HADatAc-Developers-Guide)
 
 1. [Development Installation](https://github.com/paulopinheiro1234/hadatac/wiki/HADatAc-User-Guide#1-installing-hadatac)  
-   1.1. [Installing for Linux](https://github.com/paulopinheiro1234/hadatac-devguide/wiki/1.1.-Installing-for-Linux)    1.2. [Installing for MacOS](https://github.com/paulopinheiro1234/hadatac/wiki/1.3.-Installing-for-MacOS-(OSX)) 
+   1.1. [Installing for Linux](https://github.com/paulopinheiro1234/hadatac-devguide/wiki/1.1.-Installing-for-Linux)    
+   1.2. [Installing for MacOS](https://github.com/paulopinheiro1234/hadatac-devguide/wiki/1.2.-Installing-for-MacOS)  
 2. [Underlying Technologies](https://github.com/paulopinheiro1234/hadatac-devguide/wiki/HADatAc-Developers-Guide#2-underlying-technologies)    
    2.1. [Git]()  
    2.2. [Java]()      
