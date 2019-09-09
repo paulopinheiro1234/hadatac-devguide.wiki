@@ -4,24 +4,24 @@ This documentation is about how to understand HADatAc code and to contribute to 
  
 ## Development Installation
 
-[Section 1] Explains the process of creating a development environment for HADatAc developers. The installation of HADatAc in a production environment is described in the User Guide
+[Section 1]() Explains the process of creating a development environment for HADatAc developers. The installation of HADatAc in a production environment is described in the User Guide
 
 ## Underlying Technologies
 
-[Section 2] provides a list of links to technologies used in HADatAc. HADatAc-specific usages of these technologies are also described along with the link to these technologies. 
+[Section 2]() provides a list of links to technologies used in HADatAc. HADatAc-specific usages of these technologies are also described along with the link to these technologies. 
 
 ## Work with HADatAc Code in Git
 
-[Section 3] describes how to get the source code, and how to contribute code back to the major repository.
+[Section 3]() describes how to get the source code, and how to contribute code back to the major repository.
 
 ## Package Organization
 
-[Section 4] describes how HADatAc functionalities are organized in the code.
+[Section 4]() describes how HADatAc functionalities are organized in the code.
 
 ## Regression Test
 
-[Section 5] describes how to verify if the overall code is still working fine after some part of the code has been modified.
+[Section 5]() describes how to verify if the overall code is still working fine after some part of the code has been modified.
 
 ## Complex Code Explained
 
-[Section 6] provides a more in-depth description of complex classes of the framework
+[Section 6]() provides a more in-depth description of complex classes of the framework
