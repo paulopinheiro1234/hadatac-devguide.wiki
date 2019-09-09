@@ -20,7 +20,7 @@ This documentation is about how to understand HADatAc code and to contribute to 
 
 ## Regression Test
 
-[Section 5]() describes how to verify if the overall code is still working fine after some part of the code has been modified.
+[Section 5](https://github.com/paulopinheiro1234/hadatac-devguide/wiki/5.-Study-Ingestion-Test) describes how to verify if the overall code is still working fine after some part of the code has been modified.
 
 ## Complex Code Explained
 
