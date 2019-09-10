@@ -8,7 +8,7 @@ This documentation is about how to understand HADatAc code and to contribute to 
 
 ## Underlying Technologies
 
-[Section 2]() provides a list of links to technologies used in HADatAc. HADatAc-specific usages of these technologies are also described along with the link to these technologies. 
+[Section 2](https://github.com/paulopinheiro1234/hadatac-devguide/wiki/2.-Underlying-Technologies) provides a list of links to technologies used in HADatAc. HADatAc-specific usages of these technologies are also described along with the link to these technologies. 
 
 ## Work with HADatAc Code in Git
 
