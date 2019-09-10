@@ -5,7 +5,7 @@
 1. [Development Installation](https://github.com/paulopinheiro1234/hadatac-devguide/wiki/HADatAc-Developers-Guide#1-development-installation)  
    1.1. [Installing for Linux](https://github.com/paulopinheiro1234/hadatac-devguide/wiki/1.1.-Installing-for-Linux)    
    1.2. [Installing for MacOS](https://github.com/paulopinheiro1234/hadatac-devguide/wiki/1.2.-Installing-for-MacOS)  
-2. [Underlying Technologies](https://github.com/paulopinheiro1234/hadatac-devguide/wiki/HADatAc-Developers-Guide#2-underlying-technologies)    
+2. [Underlying Technologies](https://github.com/paulopinheiro1234/hadatac-devguide/wiki/2.-Underlying-Technologies)    
    2.1. [Git]()  
    2.2. [Programming Languages]()      
    2.3. [Play Framework]()  
