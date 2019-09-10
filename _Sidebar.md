@@ -9,7 +9,7 @@
    2.1. [Git](https://github.com/paulopinheiro1234/hadatac-devguide/wiki/2.-Underlying-Technologies#21-git-versioning-control)  
    2.2. [Programming Languages](https://github.com/paulopinheiro1234/hadatac-devguide/wiki/2.-Underlying-Technologies#22-programming-languages)      
    2.3. [Play Framework](https://github.com/paulopinheiro1234/hadatac-devguide/wiki/2.-Underlying-Technologies#23-play-framework)  
-   2.4. [Repositories]()  
+   2.4. [Repositories](https://github.com/paulopinheiro1234/hadatac-devguide/wiki/2.-Underlying-Technologies#24-repositories)  
    2.5. [APIS]() 
 3. [Work with HADatAc Code in Git](https://github.com/paulopinheiro1234/hadatac-devguide/wiki/HADatAc-Developers-Guide#3-work-with-hadatac-code-in-git)  
    3.1. [Cloning the code]()  
