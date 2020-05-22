@@ -23,4 +23,6 @@
    6.1. [Data Ingestion]()  
    6.2. [Data Faceted Search](https://github.com/paulopinheiro1234/hadatac-devguide/wiki/6.2.-Data-Faceted-Search)
    6.3. [Data Spatial Search]()      
-   6.4. [Object Alignment]() 
+   6.4. [Object Alignment]()    
+7. [Working Files]()   
+   7.1. [SDD Editor]().   
