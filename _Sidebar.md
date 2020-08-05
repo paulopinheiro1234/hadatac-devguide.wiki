@@ -16,8 +16,8 @@
    3.2. [Forking the code]()  
    3.3. [Pull Requests]()  
 4. [Package Organization](https://github.com/paulopinheiro1234/hadatac-devguide/wiki/HADatAc-Developers-Guide#4-package-organization)  
-   4.1. [Console Classes]()  
-   4.2. [POJO Classes](https://github.com/paulopinheiro1234/hadatac-devguide/wiki/4.2.-POJO-Classes)  
+   4.1. [Console Classes](4.-Package-Organization#41-console-classes  
+   4.2. [POJO Classes](4.-Package-Organization#42-POJO-Classes)  
 5. [Study Ingestion Test](https://github.com/paulopinheiro1234/hadatac-devguide/wiki/5.-Study-Ingestion-Test)  
 6. [Complex Code Explained](https://github.com/paulopinheiro1234/hadatac-devguide/wiki/HADatAc-Developers-Guide#6-complex-code-explained)  
    6.1. [Data Ingestion]()  
