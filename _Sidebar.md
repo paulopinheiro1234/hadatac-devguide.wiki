@@ -12,7 +12,7 @@
    2.4. [Repositories](2.-Underlying-Technologies#24-repositories)  
    2.5. [APIs and Libraries]() 
 3. [Work with HADatAc Code in Git](3.-Work-with-HADatAc-Code-in-Git)  
-   3.1. [Cloning the code]()  
+   3.1. [Cloning the code](3.-Work-with-HADatAc-Code-in-Git#31-cloning-the-code)  
    3.2. [Forking the code]()  
    3.3. [Pull Requests]()  
 4. [Package Organization](https://github.com/paulopinheiro1234/hadatac-devguide/wiki/HADatAc-Developers-Guide#4-package-organization)  
