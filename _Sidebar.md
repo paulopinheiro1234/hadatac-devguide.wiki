@@ -2,7 +2,7 @@
 
 [Developer Guide](https://github.com/paulopinheiro1234/hadatac-devguide/wiki/HADatAc-Developers-Guide)
 
-1. [Development Installation](1-Development-Installation)  
+1. [Development Installation](1.-Development-Installation)  
    1.1. [Installing for Linux](1.1.-Installing-for-Linux)    
    1.2. [Installing for MacOS](1.2.-Installing-for-MacOS)  
 2. [Underlying Technologies](https://github.com/paulopinheiro1234/hadatac-devguide/wiki/2.-Underlying-Technologies)    
