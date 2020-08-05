@@ -16,7 +16,7 @@ This documentation is about how to understand HADatAc code and to contribute to 
 
 ## Package Organization
 
-[Section 4](4.-Package-Organization describes how HADatAc functionalities are organized in the code)
+[Section 4](4.-Package-Organization) describes how HADatAc functionalities are organized in the code.
 
 ## Regression Test
 
