@@ -12,7 +12,7 @@ This documentation is about how to understand HADatAc code and to contribute to 
 
 ## Work with HADatAc Code in Git
 
-[Section 3]() describes how to get the source code, and how to contribute code back to the major repository.
+[Section 3](3.-Work-with-HADatAc-Code-in-Git) describes how to get the source code, and how to contribute code back to the major repository.
 
 ## Package Organization
 
