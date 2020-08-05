@@ -4,7 +4,7 @@ This documentation is about how to understand HADatAc code and to contribute to 
  
 ## Development Installation
 
-[Section 1](#1.-Development-Installation) explains the process of creating a development environment for HADatAc developers. The installation of HADatAc in a production environment is described in the User Guide
+[Section 1](1.-Development-Installation) explains the process of creating a development environment for HADatAc developers. The installation of HADatAc in a production environment is described in the User Guide
 
 ## Underlying Technologies
 
