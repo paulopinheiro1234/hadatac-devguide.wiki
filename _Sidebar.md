@@ -1,6 +1,6 @@
 <img src="https://raw.githubusercontent.com/paulopinheiro1234/hadatac-screenshots/master/hadatac-logo.png" width="220">
 
-[Developer Guide](https://github.com/paulopinheiro1234/hadatac-devguide/wiki/HADatAc-Developers-Guide)
+[Developer Guide](.)
 
 1. [Development Installation](1.-Development-Installation)  
    1.1. [Installing for Linux](1.1.-Installing-for-Linux)    
